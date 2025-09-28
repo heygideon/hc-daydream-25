@@ -1,12 +1,13 @@
 import k from "../kaplay";
 
+const KNIGHT_POSITIONS = [
+  [672, 246],
+  [1152, 246],
+  [1488, 246],
+];
+
 export function addKnights() {
-  const knight = k.add([
-    k.sprite("knight"),
-    k.pos(120, center().y),
-    k.anchor("center"),
-    k.scale(1.5),
-    k.area(),
-    "knight",
-  ]);
+  KNIGHT_POSITIONS.forEach(([x, y]) => {
+    k.add([k.sprite("knight"), k.pos(x, y), k.scale(1.5), k.area(), "knight"]);
+  });
 }

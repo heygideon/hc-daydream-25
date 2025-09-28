@@ -18,5 +18,8 @@ export default kaplay({
     right: {
       keyboard: ["right", "d"],
     },
+    interact: {
+      keyboard: ["space", "enter"],
+    },
   },
 });
